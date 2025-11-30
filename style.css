@@ -1,0 +1,35 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f9;
+}
+
+#editor {
+    width: 80%;
+    max-width: 800px;
+    height: 50vh;
+    padding: 30px;
+    border: none;
+    outline: none;
+    font-size: 1.5em;
+    line-height: 1.6;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    
+    /* Key CSS property for the smooth fade effect */
+    transition: opacity 2s ease-out;
+    
+    /* Start with full opacity (optional, handled by JS later) */
+    opacity: 1;
+}
+
+/* Placeholder visibility for contenteditable element */
+[contenteditable]:empty:before {
+    content: attr(placeholder);
+    color: #aaa;
+    pointer-events: none;
+}
